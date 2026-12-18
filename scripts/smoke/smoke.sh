@@ -23,6 +23,7 @@ for n in E.parse('$OUT/ui.xml').getroot().iter('node'):
 }
 python3 "$HERE/make_epub.py" "$OUT/test.epub"
 B64=$(base64 -w0 "$OUT/test.epub")
+adb shell settings put global hide_error_dialogs 1   # no "isn't responding" dialogs over the test
 adb shell settings put system screen_off_timeout 600000
 adb shell svc power stayon true
 adb shell input keyevent KEYCODE_WAKEUP

@@ -61,6 +61,26 @@ struct LibraryView {
     data_dir: String,
 }
 
+/// The request body as bytes. Desktop and iOS send it raw; Android's WebView cannot hand a
+/// request body to the app, so there the page sends `{ "base64": "..." }` as JSON instead.
+fn body_bytes<'a>(request: &'a Request<'_>) -> Option<std::borrow::Cow<'a, [u8]>> {
+    use base64::Engine;
+    use std::borrow::Cow;
+    match request.body() {
+        InvokeBody::Raw(b) => Some(Cow::Borrowed(b.as_slice())),
+        InvokeBody::Json(v) => match v.get("base64").and_then(|s| s.as_str()) {
+            Some(s) => base64::engine::general_purpose::STANDARD.decode(s).ok().map(Cow::Owned),
+            None => v
+                .as_array()?
+                .iter()
+                .map(|n| n.as_u64().and_then(|n| u8::try_from(n).ok()))
+                .collect::<Option<Vec<u8>>>()
+                .map(Cow::Owned),
+        },
+    }
+}
+
+
 #[tauri::command]
 fn library(state: State<App>) -> LibraryView {
     let lib = state.lib.lock().unwrap();
@@ -79,9 +99,10 @@ struct Imported {
 /// `x-id` (new book id), `x-now` (epoch ms).
 #[tauri::command]
 fn book_import(state: State<App>, request: Request<'_>) -> Res<Imported> {
-    let InvokeBody::Raw(bytes) = request.body() else {
+    let Some(bytes) = body_bytes(&request) else {
         return Err("expected the book's bytes".into());
     };
+    let bytes: &[u8] = &bytes;
     let header = |n: &str| request.headers().get(n).and_then(|v| v.to_str().ok()).unwrap_or("").to_string();
     let name = percent_decode(&header("x-name"));
     let id = header("x-id");
@@ -99,7 +120,7 @@ fn book_import(state: State<App>, request: Request<'_>) -> Res<Imported> {
     std::fs::create_dir_all(dir.join("img")).map_err(|e| e.to_string())?;
     let result = if is_epub {
         let img_dir = dir.clone();
-        epub::read_epub(bytes.clone(), |file, data| {
+        epub::read_epub(bytes.to_vec(), |file, data| {
             let _ = std::fs::write(img_dir.join(file), data);
         })
         .map_err(|e| e.to_string())
