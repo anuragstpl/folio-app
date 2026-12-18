@@ -10,6 +10,8 @@ const COMMANDS: &[&str] = &[
     "device_info",
     "tts_speak",
     "tts_stop",
+    "register_listener",
+    "remove_listener",
 ];
 
 fn main() {

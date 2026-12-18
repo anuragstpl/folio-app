@@ -9,4 +9,6 @@ permissions = [
   "allow-device-info",
   "allow-tts-speak",
   "allow-tts-stop",
+  "allow-register-listener",
+  "allow-remove-listener",
 ]
