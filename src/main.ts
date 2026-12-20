@@ -4,6 +4,7 @@ import { Pager } from "./pager";
 import { chunks, setOnDone, speak, stopSpeaking } from "./speech";
 import { $, closeSheet, confirmSheet, h, openSheet, sheetOpen, toast, whenSheetCloses } from "./ui";
 import { BANNER_AD_UNIT } from "./ads";
+import { askIfDue, noteGoodMoment } from "./review";
 
 // ---- Settings ------------------------------------------------------------------------
 
@@ -357,6 +358,7 @@ async function turn(dir: 1 | -1): Promise<void> {
     else if (chapter < book.chapters.length - 1) await showChapter(chapter + 1, 0);
     else {
       toast("The end. You've finished this book.");
+      noteGoodMoment(4);
       await api.position(book.id, chapter, 1);
       return;
     }
@@ -369,6 +371,8 @@ async function turn(dir: 1 | -1): Promise<void> {
   savePosition();
 }
 
+let readingSince = 0;
+
 async function openBook(id: string): Promise<void> {
   try {
     book = await api.book(id);
@@ -377,6 +381,7 @@ async function openBook(id: string): Promise<void> {
     return;
   }
   void api.open(id);
+  readingSince = Date.now();
   $("reader-book-title").textContent = book.title;
   $("screen-library").hidden = true;
   $("screen-reader").hidden = false;
@@ -399,6 +404,10 @@ async function closeReader(fromHistory = false): Promise<void> {
   void kit("keep_awake", { on: false }).catch(() => {});
   if (!fromHistory && history.state?.reader) history.back();
   await loadLibrary();
+  // Ten minutes or more of reading counts toward asking for a rating, asked here in the library.
+  if (readingSince && Date.now() - readingSince >= 10 * 60_000) noteGoodMoment();
+  readingSince = 0;
+  askIfDue(4);
 }
 
 // Taps and swipes on the page.

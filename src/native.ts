@@ -85,3 +85,8 @@ export async function setupChrome(bannerColor: string, darkBars = false): Promis
 export function setBars(dark: boolean): void {
   void kit("set_system_bars", { dark }).catch(() => {});
 }
+
+/** Ask Google Play / the App Store for its rating card. The store decides whether it shows. */
+export function requestReview(): void {
+  kit("request_review").catch(() => {});
+}
