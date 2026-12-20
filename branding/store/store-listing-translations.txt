@@ -1,0 +1,245 @@
+Store listing translations for Folio: EPUB & Ebook Reader.
+Each section below is one language. Use the text exactly as written: App name, Short description, Full description.
+
+===== LANGUAGE: es-419 (Spanish (Latin America)) =====
+App name: Folio: Lector de EPUB y eBooks
+Short description: Lee libros EPUB y TXT sin conexión, con modo oscuro, lectura en voz alta
+Full description:
+Folio es un lector de EPUB y libros electrónicos tranquilo para los libros EPUB y TXT que ya tienes. Abre un libro y recuerda dónde ibas: sin cuenta, sin registro, sin tienda que te empuje a comprar y sin funciones detrás de una suscripción. Un pequeño banner en la parte inferior lo mantiene así.
+
+TU BIBLIOTECA
+• Importa archivos EPUB y TXT desde tu teléfono, descargas o la nube, varios a la vez
+• "Seguir leyendo" pone primero el libro que tienes a medias
+• Filtra por Leyendo o Terminados y busca por título o autor
+• Cada libro muestra tu progreso y cuántos minutos de lectura quedan
+
+LECTURA CÓMODA
+• Páginas reales: desliza o toca los bordes para pasar página
+• Cuatro temas: Blanco, Sepia, Modo oscuro y E-ink
+• Tamaño de letra ajustable, con Literata, una tipografía para leer mucho rato
+• Índice del libro, marcadores con un toque y búsqueda en todo el libro
+
+LECTURA EN VOZ ALTA
+• Folio puede leerte el libro con la voz de texto a voz de tu teléfono, resaltando el párrafo y pasando las páginas solo
+
+PRIVADO
+• Tus libros se quedan en tu teléfono; no tenemos servidor
+• Funciona totalmente sin conexión
+
+Folio abre archivos EPUB sin DRM y de texto plano. No abre PDF ni libros protegidos con DRM.
+
+===== LANGUAGE: es-ES (Spanish (Spain)) =====
+App name: Folio: Lector de EPUB y eBooks
+Short description: Lee libros EPUB y TXT sin conexión, con modo oscuro, lectura en voz alta
+Full description:
+Folio es un lector de EPUB y libros electrónicos tranquilo para los libros EPUB y TXT que ya tienes. Abre un libro y recuerda dónde ibas: sin cuenta, sin registro, sin tienda que te empuje a comprar y sin funciones detrás de una suscripción. Un pequeño banner en la parte inferior lo mantiene así.
+
+TU BIBLIOTECA
+• Importa archivos EPUB y TXT desde tu teléfono, descargas o la nube, varios a la vez
+• "Seguir leyendo" pone primero el libro que tienes a medias
+• Filtra por Leyendo o Terminados y busca por título o autor
+• Cada libro muestra tu progreso y cuántos minutos de lectura quedan
+
+LECTURA CÓMODA
+• Páginas reales: desliza o toca los bordes para pasar página
+• Cuatro temas: Blanco, Sepia, Modo oscuro y E-ink
+• Tamaño de letra ajustable, con Literata, una tipografía para leer mucho rato
+• Índice del libro, marcadores con un toque y búsqueda en todo el libro
+
+LECTURA EN VOZ ALTA
+• Folio puede leerte el libro con la voz de texto a voz de tu teléfono, resaltando el párrafo y pasando las páginas solo
+
+PRIVADO
+• Tus libros se quedan en tu teléfono; no tenemos servidor
+• Funciona totalmente sin conexión
+
+Folio abre archivos EPUB sin DRM y de texto plano. No abre PDF ni libros protegidos con DRM.
+
+===== LANGUAGE: pt-BR (Portuguese (Brazil)) =====
+App name: Folio: Leitor de EPUB e eBooks
+Short description: Leia EPUB e TXT offline, com modo escuro, leitura em voz alta e marcadores
+Full description:
+Folio é um leitor de EPUB e eBooks tranquilo para os livros EPUB e TXT que você já tem. Abra um livro e ele lembra onde você parou: sem conta, sem cadastro, sem loja empurrando compras e sem recursos atrás de assinatura. Um pequeno banner na parte de baixo mantém assim.
+
+SUA BIBLIOTECA
+• Importe arquivos EPUB e TXT do celular, dos downloads ou da nuvem, vários de uma vez
+• "Continuar lendo" coloca primeiro o livro que você está lendo
+• Filtre por Lendo ou Concluídos e pesquise por título ou autor
+• Cada livro mostra o progresso e quantos minutos de leitura faltam
+
+LEITURA CONFORTÁVEL
+• Páginas de verdade: deslize ou toque nas bordas para virar
+• Quatro temas: Branco, Sépia, Modo escuro e E-ink
+• Tamanho da letra ajustável, com Literata, uma fonte feita para leituras longas
+• Sumário do livro, marcadores com um toque e busca no livro inteiro
+
+LEITURA EM VOZ ALTA
+• O Folio lê o livro para você com a voz de leitura do seu celular, destacando o parágrafo e virando as páginas sozinho
+
+PRIVADO
+• Seus livros ficam no seu celular; não temos servidor
+• Funciona totalmente offline
+
+O Folio abre arquivos EPUB sem DRM e texto simples. Não abre PDF nem livros protegidos por DRM.
+
+===== LANGUAGE: id (Indonesian) =====
+App name: Folio: Pembaca EPUB & Ebook
+Short description: Baca buku EPUB dan TXT offline, dengan mode gelap, bacakan teks, dan penanda
+Full description:
+Folio adalah aplikasi pembaca EPUB dan ebook yang tenang untuk buku EPUB dan TXT yang sudah kamu miliki. Buka buku dan Folio mengingat halaman terakhirmu: tanpa akun, tanpa pendaftaran, tanpa toko yang mendorongmu membeli, dan tanpa fitur yang dikunci di balik langganan. Satu banner kecil di bagian bawah menjaganya tetap begitu.
+
+PERPUSTAKAANMU
+• Impor file EPUB dan TXT dari ponsel, unduhan, atau cloud, beberapa sekaligus
+• "Lanjutkan membaca" menaruh buku yang sedang kamu baca di depan
+• Saring Sedang dibaca atau Selesai, dan cari berdasarkan judul atau penulis
+• Setiap buku menampilkan progres dan sisa menit membaca
+
+MEMBACA DENGAN NYAMAN
+• Halaman sungguhan: geser atau ketuk tepi layar untuk membalik
+• Empat tema: Putih, Sepia, Mode gelap, dan E-ink
+• Ukuran teks bisa diatur, dengan Literata, huruf yang dibuat untuk membaca lama
+• Daftar isi, penanda satu ketuk, dan pencarian di seluruh buku
+
+BACAKAN TEKS
+• Folio bisa membacakan buku dengan suara text-to-speech ponselmu, menyorot paragraf dan membalik halaman sendiri
+
+PRIVASI
+• Bukumu tetap di ponselmu; kami tidak punya server
+• Bisa dipakai sepenuhnya offline
+
+Folio membuka file EPUB tanpa DRM dan teks biasa. Folio tidak membuka PDF atau buku yang dilindungi DRM.
+
+===== LANGUAGE: de-DE (German) =====
+App name: Folio: EPUB-Reader & E-Books
+Short description: EPUB- und TXT-Bücher offline lesen, mit Dunkelmodus, Vorlesen und Lesezeichen
+Full description:
+Folio ist ein ruhiger EPUB-Reader und E-Book-Reader für die EPUB- und TXT-Bücher, die du schon hast. Öffne ein Buch, und Folio merkt sich, wo du warst: kein Konto, keine Anmeldung, kein Shop, der dich zum Kaufen drängt, und keine Funktion hinter einem Abo. Ein kleines Banner am unteren Rand sorgt dafür, dass es so bleibt.
+
+DEINE BIBLIOTHEK
+• EPUB- und TXT-Dateien vom Handy, aus Downloads oder der Cloud importieren, auch mehrere auf einmal
+• "Weiterlesen" zeigt das angefangene Buch zuerst
+• Filter für Lese ich und Gelesen, Suche nach Titel oder Autor
+• Jedes Buch zeigt den Fortschritt und die restliche Lesezeit
+
+ANGENEHM LESEN
+• Echte Seiten: wischen oder an den Rand tippen zum Umblättern
+• Vier Designs: Weiß, Sepia, Dunkelmodus und E-Ink
+• Einstellbare Schriftgröße in Literata, einer Schrift für langes Lesen
+• Inhaltsverzeichnis, Lesezeichen mit einem Tipp und Volltextsuche im Buch
+
+VORLESEN
+• Folio liest dir das Buch mit der Sprachausgabe deines Handys vor, hebt den Absatz hervor und blättert selbst um
+
+PRIVAT
+• Deine Bücher bleiben auf deinem Handy; wir betreiben keinen Server
+• Funktioniert komplett offline
+
+Folio öffnet DRM-freie EPUB- und Textdateien. PDF und DRM-geschützte Bücher werden nicht unterstützt.
+
+===== LANGUAGE: fr-FR (French (France)) =====
+App name: Folio: Liseuse EPUB & eBooks
+Short description: Lisez vos livres EPUB et TXT hors ligne : mode sombre, lecture à voix haute
+Full description:
+Folio est une liseuse EPUB calme pour les livres EPUB et TXT que vous possédez déjà. Ouvrez un livre et Folio se souvient où vous en étiez : pas de compte, pas d'inscription, pas de boutique qui pousse à acheter et aucune fonction derrière un abonnement. Une petite bannière en bas de l'écran permet qu'il en reste ainsi.
+
+VOTRE BIBLIOTHÈQUE
+• Importez des fichiers EPUB et TXT depuis le téléphone, les téléchargements ou le cloud, plusieurs à la fois
+• "Continuer la lecture" place en premier le livre en cours
+• Filtrez par En cours ou Terminés, et cherchez par titre ou auteur
+• Chaque livre affiche votre progression et le temps de lecture restant
+
+UNE LECTURE CONFORTABLE
+• De vraies pages : balayez ou touchez les bords pour tourner
+• Quatre thèmes : Blanc, Sépia, Mode sombre et E-ink
+• Taille du texte réglable, en Literata, une police pensée pour les longues lectures
+• Table des matières, signets en un geste et recherche dans tout le livre
+
+LECTURE À VOIX HAUTE
+• Folio vous lit le livre avec la synthèse vocale de votre téléphone, en surlignant le paragraphe et en tournant les pages tout seul
+
+CONFIDENTIEL
+• Vos livres restent sur votre téléphone ; nous n'avons pas de serveur
+• Fonctionne entièrement hors ligne
+
+Folio ouvre les fichiers EPUB sans DRM et les fichiers texte. Il n'ouvre pas les PDF ni les livres protégés par DRM.
+
+===== LANGUAGE: it-IT (Italian) =====
+App name: Folio: Lettore EPUB ed eBook
+Short description: Leggi libri EPUB e TXT offline, con tema scuro, lettura ad alta voce, segnalibri
+Full description:
+Folio è un lettore EPUB e di eBook tranquillo per i libri EPUB e TXT che hai già. Apri un libro e Folio ricorda dove eri arrivato: nessun account, nessuna registrazione, nessun negozio che spinge a comprare e nessuna funzione dietro un abbonamento. Un piccolo banner in basso fa sì che resti così.
+
+LA TUA LIBRERIA
+• Importa file EPUB e TXT dal telefono, dai download o dal cloud, anche più di uno alla volta
+• "Continua a leggere" mette per primo il libro che stai leggendo
+• Filtra per In lettura o Finiti e cerca per titolo o autore
+• Ogni libro mostra i progressi e i minuti di lettura rimasti
+
+LETTURA COMODA
+• Pagine vere: scorri o tocca i bordi per girare pagina
+• Quattro temi: Bianco, Seppia, Tema scuro ed E-ink
+• Dimensione del testo regolabile, in Literata, un carattere pensato per leggere a lungo
+• Indice del libro, segnalibri con un tocco e ricerca in tutto il libro
+
+LETTURA AD ALTA VOCE
+• Folio può leggerti il libro con la sintesi vocale del telefono, evidenziando il paragrafo e girando le pagine da solo
+
+PRIVACY
+• I tuoi libri restano sul telefono; non abbiamo server
+• Funziona completamente offline
+
+Folio apre file EPUB senza DRM e file di testo. Non apre PDF né libri protetti da DRM.
+
+===== LANGUAGE: ja-JP (Japanese) =====
+App name: Folio: EPUB電子書籍リーダー
+Short description: EPUB・TXTの本をオフラインで。ダークモード、読み上げ、しおり、全文検索に対応
+Full description:
+Folio は、手持ちの EPUB や TXT の本をゆったり読むための電子書籍リーダーです。本を開けば、前回の続きから読めます。アカウント登録も、購入をすすめるストアも、サブスクリプションでロックされた機能もありません。画面下の小さなバナー広告ひとつでこの形を保っています。
+
+本棚
+• スマートフォン、ダウンロード、クラウドから EPUB・TXT ファイルを読み込み（まとめて追加も可能）
+• 「続きを読む」で読みかけの本をすぐに再開
+• 読書中／読了で絞り込み、タイトルや著者で検索
+• 各本に進み具合と残りの読書時間を表示
+
+快適な読書
+• 本物のページ：スワイプか画面の端をタップでページ送り
+• 4つのテーマ：ホワイト、セピア、ダークモード、E-ink
+• 文字サイズを調整可能。長文向けの書体 Literata で表示
+• 目次、ワンタップのしおり、本全体の検索
+
+読み上げ
+• スマートフォンの音声読み上げ機能で本を朗読。読んでいる段落をハイライトし、ページも自動でめくります
+
+プライバシー
+• 本はスマートフォンの中だけに保存。サーバーは運用していません
+• 完全オフラインで使えます
+
+DRM のない EPUB とテキストファイルに対応しています。PDF や DRM で保護された本は開けません。
+
+===== LANGUAGE: hi-IN (Hindi) =====
+App name: Folio: EPUB & Ebook Reader
+Short description: EPUB और TXT किताबें offline पढ़ें: dark mode, read aloud और bookmarks के साथ
+Full description:
+Folio आपकी अपनी EPUB और TXT किताबों के लिए एक शांत EPUB reader और ebook reader है। किताब खोलें, और यह याद रखता है कि आप कहाँ थे: कोई account नहीं, कोई sign-up नहीं, ख़रीदने के लिए धकेलने वाला कोई store नहीं और subscription के पीछे छिपा कोई फ़ीचर नहीं। नीचे एक छोटा banner इसे ऐसा ही रखता है।
+
+आपकी लाइब्रेरी
+• फ़ोन, downloads या cloud से EPUB और TXT फ़ाइलें import करें, एक साथ कई भी
+• "Continue reading" अधूरी किताब को सबसे पहले रखता है
+• Reading या Finished से filter करें, और title या author से खोजें
+• हर किताब पर प्रगति और बाक़ी पढ़ने का समय
+
+आराम से पढ़ें
+• असली पन्ने: swipe करें या किनारे टैप करके पन्ना पलटें
+• चार theme: White, Sepia, Dark mode और E-ink
+• Text का साइज़ बदलें, लंबे पढ़ने के लिए बने Literata font में
+• Table of contents, एक टैप में bookmark और पूरी किताब में search
+
+READ ALOUD
+• Folio आपके फ़ोन की text-to-speech आवाज़ से किताब पढ़कर सुना सकता है, पैराग्राफ़ highlight करता है और पन्ने ख़ुद पलटता है
+
+निजी
+• आपकी किताबें आपके फ़ोन पर ही रहती हैं; हमारा कोई server नहीं
+• पूरी तरह offline काम करता है
+
+Folio DRM-free EPUB और plain-text फ़ाइलें खोलता है। PDF या DRM वाली किताबें नहीं खुलतीं।

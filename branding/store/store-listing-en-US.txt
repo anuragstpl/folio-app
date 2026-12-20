@@ -1,0 +1,40 @@
+App name: Folio: EPUB & Ebook Reader
+Short description: Read EPUB and TXT books offline, with dark mode, read aloud and bookmarks
+
+Full description:
+Folio is a calm EPUB reader and ebook reader for the EPUB and TXT books you already own. Open a book and it simply remembers where you were: no account, no sign-up, no store pushing you to buy, and no feature hidden behind a subscription. It works offline, with dark mode, a sepia theme, read aloud and bookmarks. One small banner at the bottom keeps it this way.
+
+A BOOK LIBRARY THAT GETS OUT OF THE WAY
+• Import EPUB and TXT files from your phone, downloads or cloud storage; add several at once
+• "Continue reading" puts the book you are in the middle of first
+• Filter by Reading or Finished, and search your library by title or author
+• Each book shows how far you are and about how many minutes of reading are left
+• The same file is never added twice
+
+COMFORTABLE READING
+• Real pages: swipe or tap the edges to turn
+• Four themes: White, Sepia, Dark mode and E-ink (no page animations, for e-ink style screens)
+• Larger or smaller text, set in Literata, a typeface made for long reading
+• The screen stays on while you read
+• A slider to jump anywhere in the book
+
+FIND YOUR WAY AROUND
+• Table of contents taken from the book itself
+• Bookmarks with one tap, listed beside the contents
+• Search the whole book and jump straight to each match
+
+READ ALOUD
+• Folio can read the book to you with your phone's own text-to-speech voice, paragraph by paragraph. The paragraph being read is highlighted and the pages turn by themselves
+
+GOOD FOR
+• Novels and non-fiction in EPUB format, including free public-domain ebooks
+• Plain-text books and notes in TXT format
+• Reading at night in dark mode, or listening with read aloud
+• Reading offline on a flight or commute
+
+PRIVATE BY DESIGN
+• Your books stay on your phone; we run no server and never upload them
+• No account, no tracking of what you read
+• Works fully offline
+
+Folio opens DRM-free EPUB and plain-text files. It does not open PDF files or books protected with DRM, such as purchases locked to another store's app.
