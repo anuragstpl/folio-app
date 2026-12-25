@@ -1,0 +1,300 @@
+12-25 02:22:58.461   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e3cee77 com.android.systemui.auto_generated_rro_product__/10039} BLOCKED
+12-25 02:22:58.461   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7a3fae4 com.google.android.soundpicker/10137} BLOCKED
+12-25 02:22:58.461   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{79b7b4d com.google.android.marvin.talkbackoverlay/10076} BLOCKED
+12-25 02:22:58.461   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7532602 com.google.android.configupdater/10129} BLOCKED
+12-25 02:22:58.461   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b87fb13 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b17e150 com.android.internal.emulation.pixel_6_pro/10015} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3b17f49 com.android.internal.emulation.pixel_7_pro/10011} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2d1a04e com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c6d356f com.android.internal.emulation.pixel_3a/10050} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3a1c27c com.android.internal.emulation.pixel_4a/10008} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d09c705 com.android.internal.emulation.pixel_6a/10025} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{aab735a com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9c1b98b com.google.android.overlay.googlewebview/10046} BLOCKED
+12-25 02:22:58.462  5772  5963 D zzawv   : File /data/user/0/com.anuragstpl.folio/cache/1743000482668.dex not found. No need for deletion
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a868a68 com.google.android.hotspot2.osulogin/10185} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{de4ce81 com.android.simappdialog/10111} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a1d6b26 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a906367 com.android.internal.display.cutout.emulation.tall/10062} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{66de514 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{524ff1 com.android.camera2/10143} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a0ed1bd com.android.systemui.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{16513b2 com.google.android.deskclock/10153} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1b5cf03 com.android.internal.systemui.navbar.twobutton/10017} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{57f99a3 com.google.android.as/10125} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ccda7d6 com.google.android.gm/10148} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ece3e80 com.android.internal.systemui.navbar.gestural_extra_wide_back/10053} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{bdbccb9 com.android.systemui.emulation.pixel_3/10013} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{50cb8fe com.android.systemui.emulation.pixel_4/10043} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{93c585f com.android.systemui.emulation.pixel_5/10070} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a18c2ac com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4e37b75 com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-25 02:22:58.462   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5f7670a com.android.systemui.emulation.pixel_8/10067} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7781b7b com.android.nfc.auto_generated_rro_product__/10028} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2a55d98 com.android.printspooler/10102} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e7d59f1 com.android.emergency.auto_generated_rro_product__/10038} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e2ce9d6 com.google.android.connectivity.resources.goldfish.overlay/10080} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9e2f457 com.android.dreams.basic/10106} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e5ebb44 com.google.android.networkstack.tethering.emulator/10021} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5fca42d com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e65cd62 com.google.android.as.oss/10120} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1b87ef3 com.android.traceur.auto_generated_rro_product__/10009} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{237da57 com.google.android.devicelockcontroller/10190} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{52e47b0 com.android.internal.emulation.pixel_3/10045} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac5629 com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8575dae com.android.internal.emulation.pixel_5/10020} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e52174f com.android.internal.emulation.pixel_6/10035} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2282edc com.android.internal.emulation.pixel_7/10069} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{38b2be5 com.android.internal.emulation.pixel_8/10036} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1bfa6ba com.google.android.captiveportallogin/10115} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{142d96b com.android.musicfx/10088} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e28a2d6 com.google.android.apps.maps/10152} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b775cc8 com.google.android.modulemetadata/10146} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac7a161 com.google.android.markup/10135} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c317486 com.android.providers.settings.auto_generated_rro_vendor__/10077} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c98a944 com.google.android.rkpdapp/10191} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3a95cae com.google.android.contacts/10154} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{833a147 com.android.server.telecom.auto_generated_rro_product__/10040} BLOCKED
+12-25 02:22:58.463   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d097d74 com.google.android.overlay.googleconfig/10055} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cfbf29d com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{da05312 com.google.android.apps.customization.pixel/10144} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{87f0ae3 com.google.android.tag/10083} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1fafce0 com.google.android.overlay.permissioncontroller/10023} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{62a1b99 com.google.android.partnersetup/10124} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5ac8e5e com.google.android.apps.wallpaper.nexus/10141} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{88d723f com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8c3070c com.google.android.nearby.halfsheet/10189} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{677d855 com.android.theme.font.notoserifsource/10071} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{baf326a com.google.android.safetycenter.resources/10180} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2f0f35b com.android.internal.display.cutout.emulation.waterfall/10037} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e1f87f8 com.android.internal.systemui.navbar.transparent/10026} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{aaa4d1 com.google.android.connectivity.resources/10188} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1860b36 com.android.providers.contacts.auto_generated_rro_product__/10016} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f416a37 com.google.android.feedback/10162} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac12ba4 com.google.android.printservice.recommendation/10108} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{463bd0d com.google.android.apps.photos/10142} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{71fa4c2 com.google.android.documentsui/10098} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cb872d3 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-25 02:22:58.464   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fb75e10 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1c1d09 com.android.systemui.emulation.pixel_7_pro/10051} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac74b0e com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a8d692f com.google.mainline.telemetry/10151} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d9c4b3c com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{6e080c5 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2310a1a com.android.wallpaper.livepicker/10091} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a11694b com.android.providers.telephony.auto_generated_rro_product__/10065} BLOCKED
+12-25 02:22:58.466   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{280df28 com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5cd6441 com.google.mainline.adservices/10136} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{845ade6 com.android.imsserviceentitlement/10117} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{68b4f27 com.google.android.healthconnect.controller/10178} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a98c5d4 com.android.internal.emulation.pixel_2_xl/10019} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{54b037d com.android.internal.emulation.pixel_3_xl/10057} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{baec272 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ed3b6c3 com.android.internal.emulation.pixel_fold/10003} BLOCKED
+12-25 02:22:58.468   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fa66b40 com.android.bookmarkprovider/10113} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2095a79 com.google.android.overlay.pixelconfigcommon/10012} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a2293be com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10049} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cb0fc1f com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{326fb6c com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9bc2535 com.android.systemui.emulation.pixel_6a/10041} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4702dca com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f272d4a com.google.android.settings.intelligence/10118} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d4e9daf com.google.android.projection.gearhead/10123} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5f33b3b com.google.android.uwb.resources/10173} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d384c5a com.android.cts.ctsshim/10177} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f3e6258 com.google.android.wifi.resources/10184} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{796dfb1 com.google.android.wifi.dialog/10186} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{74b5c96 com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 02:22:58.469   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3505017 com.google.android.odad/10122} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a634c04 com.android.settings.auto_generated_rro_product__/10034} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c88c5ed com.android.internal.systemui.navbar.gestural/10054} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4d8ac22 com.google.android.apps.youtube.music/10155} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8ffd6b3 com.android.bluetoothmidiservice/10107} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9cb2470 com.android.storagemanager.auto_generated_rro_product__/10029} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f38d3e9 com.google.android.cellbroadcastreceiver/10171} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{af9686e com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d172b0f android.auto_generated_rro_product__/10066} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e96179c com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fc1c5a5 com.google.android.inputmethod.latin/10145} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2579d7a android.auto_generated_rro_vendor__/10079} BLOCKED
+12-25 02:22:58.470   537   949 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7a5692b com.google.android.apps.restore/10121} BLOCKED
+12-25 02:22:58.587   537  1983 D ConnectivityService: requestNetwork for uid/pid:10192/5772 activeRequest: null callbackRequest: 152 [NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:22:58.601   537   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.601   537   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.602   537   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.602   537   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=153, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.691   537   949 D ConnectivityService: requestNetwork for uid/pid:10192/5772 activeRequest: null callbackRequest: 154 [NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:22:58.713   537   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.713   537   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.713   537   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.713   537   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=155, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.folio UnderlyingNetworks: Null] ]
+12-25 02:22:58.934  5772  5994 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.folio/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-25 02:22:58.937   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{6a99587 com.android.cts.priv.ctsshim/10176} BLOCKED
+12-25 02:22:58.939   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{11a1a2b com.google.android.youtube/10139} BLOCKED
+12-25 02:22:58.939   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f2dfcb4 com.android.internal.display.cutout.emulation.corner/10022} BLOCKED
+12-25 02:22:58.939   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cba0dd com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-25 02:22:58.939   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{aa2e4d2 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-25 02:22:58.939   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9a50452 com.google.android.onetimeinitializer/10126} BLOCKED
+12-25 02:22:58.940   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c000323 com.google.android.ext.shared/10100} BLOCKED
+12-25 02:22:58.940   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d083020 com.android.internal.systemui.navbar.gestural_wide_back/10004} BLOCKED
+12-25 02:22:58.940   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3e66dd9 com.android.virtualmachine.res/10172} BLOCKED
+12-25 02:22:58.940   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d6b139e com.google.android.federatedcompute/10182} BLOCKED
+12-25 02:22:58.940   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c5ae7f com.android.managedprovisioning.auto_generated_rro_product__/10024} BLOCKED
+12-25 02:22:58.940   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4902e4c com.android.carrierconfig.auto_generated_rro_vendor__/10081} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a470e95 com.android.systemui.emulation.pixel_3_xl/10031} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2f0cbaa com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e10b39b com.android.systemui.emulation.pixel_fold/10006} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8b7e338 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2d6ff11 com.android.htmlviewer/10114} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f67f876 com.google.android.health.connect.backuprestore/10179} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e3cee77 com.android.systemui.auto_generated_rro_product__/10039} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7a3fae4 com.google.android.soundpicker/10137} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{79b7b4d com.google.android.marvin.talkbackoverlay/10076} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7532602 com.google.android.configupdater/10129} BLOCKED
+12-25 02:22:58.941   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b87fb13 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b17e150 com.android.internal.emulation.pixel_6_pro/10015} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3b17f49 com.android.internal.emulation.pixel_7_pro/10011} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2d1a04e com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c6d356f com.android.internal.emulation.pixel_3a/10050} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3a1c27c com.android.internal.emulation.pixel_4a/10008} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d09c705 com.android.internal.emulation.pixel_6a/10025} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{aab735a com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9c1b98b com.google.android.overlay.googlewebview/10046} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a868a68 com.google.android.hotspot2.osulogin/10185} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{de4ce81 com.android.simappdialog/10111} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a1d6b26 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a906367 com.android.internal.display.cutout.emulation.tall/10062} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{66de514 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{524ff1 com.android.camera2/10143} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a0ed1bd com.android.systemui.auto_generated_rro_vendor__/10075} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{16513b2 com.google.android.deskclock/10153} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1b5cf03 com.android.internal.systemui.navbar.twobutton/10017} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{57f99a3 com.google.android.as/10125} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ccda7d6 com.google.android.gm/10148} BLOCKED
+12-25 02:22:58.942   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ece3e80 com.android.internal.systemui.navbar.gestural_extra_wide_back/10053} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{bdbccb9 com.android.systemui.emulation.pixel_3/10013} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{50cb8fe com.android.systemui.emulation.pixel_4/10043} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{93c585f com.android.systemui.emulation.pixel_5/10070} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a18c2ac com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4e37b75 com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5f7670a com.android.systemui.emulation.pixel_8/10067} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7781b7b com.android.nfc.auto_generated_rro_product__/10028} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2a55d98 com.android.printspooler/10102} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e7d59f1 com.android.emergency.auto_generated_rro_product__/10038} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e2ce9d6 com.google.android.connectivity.resources.goldfish.overlay/10080} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9e2f457 com.android.dreams.basic/10106} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e5ebb44 com.google.android.networkstack.tethering.emulator/10021} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5fca42d com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e65cd62 com.google.android.as.oss/10120} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1b87ef3 com.android.traceur.auto_generated_rro_product__/10009} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{237da57 com.google.android.devicelockcontroller/10190} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{52e47b0 com.android.internal.emulation.pixel_3/10045} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac5629 com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8575dae com.android.internal.emulation.pixel_5/10020} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e52174f com.android.internal.emulation.pixel_6/10035} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2282edc com.android.internal.emulation.pixel_7/10069} BLOCKED
+12-25 02:22:58.943   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{38b2be5 com.android.internal.emulation.pixel_8/10036} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1bfa6ba com.google.android.captiveportallogin/10115} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{142d96b com.android.musicfx/10088} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e28a2d6 com.google.android.apps.maps/10152} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b775cc8 com.google.android.modulemetadata/10146} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac7a161 com.google.android.markup/10135} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c317486 com.android.providers.settings.auto_generated_rro_vendor__/10077} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c98a944 com.google.android.rkpdapp/10191} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3a95cae com.google.android.contacts/10154} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{833a147 com.android.server.telecom.auto_generated_rro_product__/10040} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d097d74 com.google.android.overlay.googleconfig/10055} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cfbf29d com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{da05312 com.google.android.apps.customization.pixel/10144} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{87f0ae3 com.google.android.tag/10083} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1fafce0 com.google.android.overlay.permissioncontroller/10023} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{62a1b99 com.google.android.partnersetup/10124} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5ac8e5e com.google.android.apps.wallpaper.nexus/10141} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{88d723f com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8c3070c com.google.android.nearby.halfsheet/10189} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{677d855 com.android.theme.font.notoserifsource/10071} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{baf326a com.google.android.safetycenter.resources/10180} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2f0f35b com.android.internal.display.cutout.emulation.waterfall/10037} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e1f87f8 com.android.internal.systemui.navbar.transparent/10026} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{aaa4d1 com.google.android.connectivity.resources/10188} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1860b36 com.android.providers.contacts.auto_generated_rro_product__/10016} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f416a37 com.google.android.feedback/10162} BLOCKED
+12-25 02:22:58.944   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac12ba4 com.google.android.printservice.recommendation/10108} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{463bd0d com.google.android.apps.photos/10142} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{71fa4c2 com.google.android.documentsui/10098} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cb872d3 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fb75e10 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1c1d09 com.android.systemui.emulation.pixel_7_pro/10051} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ac74b0e com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a8d692f com.google.mainline.telemetry/10151} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d9c4b3c com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{6e080c5 com.android.providers.partnerbookmarks/10101} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2310a1a com.android.wallpaper.livepicker/10091} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a11694b com.android.providers.telephony.auto_generated_rro_product__/10065} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{280df28 com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5cd6441 com.google.mainline.adservices/10136} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{845ade6 com.android.imsserviceentitlement/10117} BLOCKED
+12-25 02:22:58.945   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{68b4f27 com.google.android.healthconnect.controller/10178} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a98c5d4 com.android.internal.emulation.pixel_2_xl/10019} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{54b037d com.android.internal.emulation.pixel_3_xl/10057} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{baec272 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ed3b6c3 com.android.internal.emulation.pixel_fold/10003} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fa66b40 com.android.bookmarkprovider/10113} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2095a79 com.google.android.overlay.pixelconfigcommon/10012} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a2293be com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10049} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{cb0fc1f com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{326fb6c com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9bc2535 com.android.systemui.emulation.pixel_6a/10041} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4702dca com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f272d4a com.google.android.settings.intelligence/10118} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d4e9daf com.google.android.projection.gearhead/10123} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{5f33b3b com.google.android.uwb.resources/10173} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d384c5a com.android.cts.ctsshim/10177} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f3e6258 com.google.android.wifi.resources/10184} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{796dfb1 com.google.android.wifi.dialog/10186} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{74b5c96 com.google.android.apps.wallpaper/10161} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3505017 com.google.android.odad/10122} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{a634c04 com.android.settings.auto_generated_rro_product__/10034} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{c88c5ed com.android.internal.systemui.navbar.gestural/10054} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{4d8ac22 com.google.android.apps.youtube.music/10155} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{8ffd6b3 com.android.bluetoothmidiservice/10107} BLOCKED
+12-25 02:22:58.948   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{9cb2470 com.android.storagemanager.auto_generated_rro_product__/10029} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{f38d3e9 com.google.android.cellbroadcastreceiver/10171} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{af9686e com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d172b0f android.auto_generated_rro_product__/10066} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e96179c com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fc1c5a5 com.google.android.inputmethod.latin/10145} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{2579d7a android.auto_generated_rro_vendor__/10079} BLOCKED
+12-25 02:22:58.949   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7a5692b com.google.android.apps.restore/10121} BLOCKED
+12-25 02:22:59.001  5772  5772 W pool-8-thread-5: type=1400 audit(0.0:52): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.folio/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=329142 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.folio
+12-25 02:22:59.009   537  1983 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{e28a2d6 com.google.android.apps.maps/10152} BLOCKED
+12-25 02:22:59.048  5772  6008 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.folio.  Requires 243734000 but found 231818047
+12-25 02:23:02.184  5772  6020 D ProfileInstaller: Installing profile for com.anuragstpl.folio
+12-25 02:23:05.785   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{1f05e6d com.google.android.contacts/10154} BLOCKED
+12-25 02:23:10.386   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{7bb7471 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-25 02:23:10.627  6100  6100 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 02:23:10.634  6100  6100 I AndroidRuntime: Using default boot image
+12-25 02:23:10.634  6100  6100 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:23:10.811  6100  6100 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 02:23:12.009  6100  6100 D AndroidRuntime: Shutting down VM
+12-25 02:23:13.347   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{b01a330 com.google.android.contacts/10154} BLOCKED
+12-25 02:23:22.476   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{fc0b969 com.google.android.contacts/10154} BLOCKED
+12-25 02:23:25.179  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: setSystemBars
+12-25 02:23:25.180  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:23:25.184  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: keepAwake
+12-25 02:23:29.550  5772  5772 W nuragstpl.folio: Accessing hidden method Landroid/view/MotionEvent;->getEventTimeNano()J (unsupported, reflection, allowed)
+12-25 02:23:32.497   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{3408824 com.google.android.contacts/10154} BLOCKED
+12-25 02:23:34.232  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-25 02:23:34.233  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-25 02:23:34.233  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: ttsSpeak
+12-25 02:23:34.255  5772  5772 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-25 02:23:34.256   537  1837 D TextToSpeechManagerPerUserService: Trying to start connection to TTS engine: com.google.android.tts
+12-25 02:23:34.329   537   537 D TextToSpeechManagerPerUserService: Connected successfully to TTS engine: com.google.android.tts
+12-25 02:23:34.329  5772  5804 I TextToSpeech: Connected to TTS engine
+12-25 02:23:34.335  5772  6261 I TextToSpeech: Setting up the connection to TTS engine...
+12-25 02:23:34.730  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: ttsSpeak
+12-25 02:23:35.117  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: ttsSpeak
+12-25 02:23:44.514  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: ttsSpeak
+12-25 02:23:48.127   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{d5226da com.google.android.contacts/10154} BLOCKED
+12-25 02:23:54.102  5772  5772 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: ttsSpeak
+12-25 02:23:58.152   537   593 I AppsFilter: interaction: PackageSetting{a3191c6 com.anuragstpl.folio/10192} -> PackageSetting{ff92b3a com.google.android.contacts/10154} BLOCKED
