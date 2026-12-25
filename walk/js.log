@@ -1,0 +1,6 @@
+"{\"banner\":\"68px\",\"top\":\"62px\",\"bottom\":\"34px\"}"
+EXCEPTION the web inspector did not answer
+EXCEPTION {"type": "object", "objectId": "{\"injectedScriptId\":3,\"id\":2}", "subtype": "error", "className": "TypeError", "description": "TypeError: null is not an object (evaluating 'c.click')"}
+""
+"panel hidden=true"
+"{\"listen\":\"Listen\",\"distinct\":[\"-\"]}"

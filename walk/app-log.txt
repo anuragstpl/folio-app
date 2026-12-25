@@ -1,0 +1,600 @@
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-25 05:43:47.664 Df Folio[29330:171ca] [com.apple.Accessibility:AXSupportCommon] WebContent[35149] Stored App AX setting: 0
+2026-12-25 05:43:47.666 Df Folio[29330:171ca] [com.apple.Accessibility:AXSupportCommon] WebContent[35149] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-25 05:43:47.670 Df Folio[29330:1a5ab] [com.apple.xpc:connection] [0x131290780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:48.088 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: frameID=4294967302, isMainFrame=1, navigationID=3119
+2026-12-25 05:43:48.094 Df Folio[29330:1727c] [com.apple.WebKit:RemoteLayerBuffers] WebContent[35149]: [renderingBackend=11] Created rendering backend for pageProxyID=2651, webPageID=2652
+2026-12-25 05:43:48.098 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] GPUProcessConnection::create - 0x10d28abc0
+2026-12-25 05:43:48.101 Df Folio[29330:171ca] [com.apple.WebKit:AppSSO] 0x10e0e80b0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 05:43:48.102 A  Folio[29330:171ca] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 05:43:48.107 A  Folio[29330:171ca] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 05:43:48.109 Df Folio[29330:171ca] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 05:43:48.111 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e1281e0 - GPUProcessProxy is taking a background assertion because a web process is requesting a connection
+2026-12-25 05:43:48.128 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e1281e0 - GPUProcessProxy::didCreateContextForVisibilityPropagation: webPageProxyID: 2651, pagePID: 2652, contextID: 15
+2026-12-25 05:43:48.131 Df Folio[29330:1b25f] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 05:43:48.133 Df Folio[29330:171ca] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 05:43:48.133 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=4294967302, isMainFrame=1, navigationID=3119, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 05:43:48.134 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=4294967302, isMainFrame=1, navigationID=3119, policyAction=Use
+2026-12-25 05:43:48.146 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSwapping] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: keep using process 35149 for navigation, reason=Process has not yet committed any provisional loads
+2026-12-25 05:43:48.147 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d8c40 - [PID=35149] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-25 05:43:48.185 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x10d28abc0 - GPUProcessConnection::didInitialize
+2026-12-25 05:43:48.188 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 05:43:48.188 Df Folio[29330:1727c] [com.apple.WebKit:Loading] WebContent[35149] 0x10d029200 - [pageID=2652, frameID=4294967302] PolicyChecker::checkNavigationPolicy: continuing because this policyAction from dispatchDecidePolicyForNavigationAction is Use
+2026-12-25 05:43:48.188 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4530802688
+2026-12-25 05:43:48.189 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, isMainFrame=1] DocumentLoader::stopLoading
+2026-12-25 05:43:48.189 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4530794496 (was 0)
+2026-12-25 05:43:48.189 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4530794496)
+2026-12-25 05:43:48.189 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=1, new=1, old=0)
+2026-12-25 05:43:48.190 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4530794496)
+2026-12-25 05:43:48.190 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-25 05:43:48.190 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::progressStarted: frameID 4294967302, value 0.100000, tracked frames 1, originating frameID 4294967302, isMainLoad 1
+2026-12-25 05:43:48.190 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didStartProvisionalLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 05:43:48.191 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x10e0d8c40 - [PID=35149] WebProcessProxy::didStartProvisionalLoadForMainFrame:
+2026-12-25 05:43:48.191 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, isMainFrame=1] DocumentLoader::startLoadingMainResource: Starting load
+2026-12-25 05:43:48.191 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149] 0x10e0e7000 - [pageID=2652, frameID=4294967302, isMainFrame=1] DocumentLoader::startLoadingMainResource: Returning substitute data
+2026-12-25 05:43:48.191 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149] 0x10e0e7000 - [pageID=2652, frameID=4294967302, isMainFrame=1] DocumentLoader::startLoadingMainResource callback: Load canceled because of substitute data
+2026-12-25 05:43:48.192 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::setDocumentLoader: Setting document loader to 4530794496 (was 4530802688)
+2026-12-25 05:43:48.192 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, isMainFrame=1] DocumentLoader::detachFromFrame
+2026-12-25 05:43:48.193 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, isMainFrame=1] DocumentLoader::stopLoading
+2026-12-25 05:43:48.193 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4530794496)
+2026-12-25 05:43:48.193 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4530794496)
+2026-12-25 05:43:48.197 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=1)
+2026-12-25 05:43:48.197 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=1)
+2026-12-25 05:43:48.206 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=32, new=1, old=1)
+2026-12-25 05:43:48.208 Df Folio[29330:171ca] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=3119
+2026-12-25 05:43:48.210 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didCommitLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 05:43:48.239 Df Folio[29330:171ca] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(2654)::hideContentUntilPendingUpdate completed
+2026-12-25 05:43:48.246 Df Folio[29330:171ca] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(2654) Unhiding layer tree
+2026-12-25 05:43:48.251 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131025000 (pageProxyID=2651) -[WKWebView _didCommitLayerTree:] - finally received commit 14.70s after visible content rect update request; transactionID 1
+2026-12-25 05:43:48.254 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131025000 (pageProxyID=2651) -[WKWebView _updateVisibleContentRects:] - scroll view state is non-stable, bailing (shouldDeferGeometryUpdates 0, dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 2, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-25 05:43:48.294 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=23] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.294 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=23 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.295 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=23] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.295 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=23] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.296 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=23] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.297 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=128, new=129, old=1)
+2026-12-25 05:43:48.299 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=24] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.299 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=24 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=24] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=24] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=24] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=25] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=25 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=25] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=25] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=25] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=26] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=26 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=26] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=26] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=26] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=27] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=27 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.300 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=27] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=27] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=27] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=28] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=28 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=28] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=28] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=28] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=29] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=29 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=29] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=29] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.302 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=29] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=30] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=30 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=30] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=30] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=30] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=31] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=31 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.303 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=31] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.304 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=31] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.304 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=31] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.304 Df Folio[29330:1727c] [com.apple.Accessibility:AXCommon] WebContent[35149] Read Per-App on Init: Smart invert = (null)
+2026-12-25 05:43:48.332 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=24] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.335 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=24] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 05:43:48.336 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=24] WebResourceLoader::didFinishResourceLoad: (length=10842)
+2026-12-25 05:43:48.336 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=24 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.337 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=25] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.337 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=25] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 05:43:48.337 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=25] WebResourceLoader::didFinishResourceLoad: (length=3118)
+2026-12-25 05:43:48.337 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=25 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.337 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=23] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.338 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=23] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.338 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=23 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.338 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=129)
+2026-12-25 05:43:48.375 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4530880512 (was 0)
+2026-12-25 05:43:48.375 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 05:43:48.375 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4530880512 (was 0)
+2026-12-25 05:43:48.375 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4530880512 (was 0)
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4530880512)
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4530880512)
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4530880512)
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::loadURLIntoChildFrame: frame load started
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::loadURL: frame load started
+2026-12-25 05:43:48.376 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::loadWithNavigationAction: frame load started
+2026-12-25 05:43:48.377 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::loadWithDocumentLoader: frame load started
+2026-12-25 05:43:48.377 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4530884608 (was 0)
+2026-12-25 05:43:48.377 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 05:43:48.377 Df Folio[29330:1727c] [com.apple.WebKit:Loading] WebContent[35149]: [pageID=2652, frameID=38654705665] PolicyChecker::checkNavigationPolicy: continuing because this is an initial empty document
+2026-12-25 05:43:48.377 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4530880512
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4530884608 (was 0)
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4530884608)
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4530884608)
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::progressStarted: frameID 38654705665, value 0.221389, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4530884608 (was 4530880512)
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::detachFromFrame
+2026-12-25 05:43:48.378 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 05:43:48.379 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4530884608)
+2026-12-25 05:43:48.379 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4530884608)
+2026-12-25 05:43:48.379 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: frameID=38654705665, isMainFrame=0, navigationID=0
+2026-12-25 05:43:48.381 Df Folio[29330:171ca] [com.apple.WebKit:AppSSO] 0x10e0e80b0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 05:43:48.381 A  Folio[29330:171ca] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 05:43:48.382 A  Folio[29330:171ca] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 05:43:48.383 Df Folio[29330:171ca] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 05:43:48.383 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didStartProvisionalLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 05:43:48.383 Df Folio[29330:171ca] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=3121
+2026-12-25 05:43:48.383 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didCommitLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 05:43:48.384 Df Folio[29330:1a5ab] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 05:43:48.384 Df Folio[29330:171ca] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 05:43:48.384 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=38654705665, isMainFrame=0, navigationID=3121, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 05:43:48.384 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=38654705665, isMainFrame=0, navigationID=3121, policyAction=Use
+2026-12-25 05:43:48.435 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::progressCompleted: frameID 38654705665, value 0.221389, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705665 isMainFrame=0] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705665, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4530798592 (was 0)
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4530798592 (was 0)
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4530798592 (was 0)
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4530798592)
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4530798592)
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4530798592)
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::loadURLIntoChildFrame: frame load started
+2026-12-25 05:43:48.436 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::loadURL: frame load started
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::loadWithNavigationAction: frame load started
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::loadWithDocumentLoader: frame load started
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4530802688 (was 0)
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::attachToFrame
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:Loading] WebContent[35149]: [pageID=2652, frameID=38654705666] PolicyChecker::checkNavigationPolicy: continuing because this is an initial empty document
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4530798592
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4530802688 (was 0)
+2026-12-25 05:43:48.437 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4530802688)
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4530802688)
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::progressStarted: frameID 38654705666, value 0.221389, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setDocumentLoader: Setting document loader to 4530802688 (was 4530798592)
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::detachFromFrame
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::stopLoading
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4530802688)
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4530802688)
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::progressCompleted: frameID 38654705666, value 0.221389, tracked frames 2, originating frameID 4294967302, isMainLoad 1
+2026-12-25 05:43:48.438 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=38654705666 isMainFrame=0] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=38654705666, isMainFrame=0] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=27] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=27] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=27] WebResourceLoader::didFinishResourceLoad: (length=3287)
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=27 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=26] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=26] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.439 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=26 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.445 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didFinishDocumentLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 05:43:48.445 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didFinishLoadForFrame: frameID=38654705665, isMainFrame=0
+2026-12-25 05:43:48.445 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: frameID=38654705666, isMainFrame=0, navigationID=0
+2026-12-25 05:43:48.446 Df Folio[29330:171ca] [com.apple.WebKit:AppSSO] 0x10e0e80b0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-25 05:43:48.446 A  Folio[29330:171ca] (AppSSO) canPerformAuthorizationWithURL
+2026-12-25 05:43:48.447 A  Folio[29330:171ca] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-25 05:43:48.447 Df Folio[29330:171ca] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-25 05:43:48.448 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didStartProvisionalLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 05:43:48.448 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didCommitLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 05:43:48.448 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didFinishDocumentLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 05:43:48.448 Df Folio[29330:171ca] [com.apple.WebKit:Loading] beginSafeBrowsingCheck: no threat, completing navigationID=3123
+2026-12-25 05:43:48.448 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didFinishLoadForFrame: frameID=38654705666, isMainFrame=0
+2026-12-25 05:43:48.449 Df Folio[29330:181f5] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-25 05:43:48.449 Df Folio[29330:171ca] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-25 05:43:48.449 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=38654705666, isMainFrame=0, navigationID=3123, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-25 05:43:48.450 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=38654705666, isMainFrame=0, navigationID=3123, policyAction=Use
+2026-12-25 05:43:48.450 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=28] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.450 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=28] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.450 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=28 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.458 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=29] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.458 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=29] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.458 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=29 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.525 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=51] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.525 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=51 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.525 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=51] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.525 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=51] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.525 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=51] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.590 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=52] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.590 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=52 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.590 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=52] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.590 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=52] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.590 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=52] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.591 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=31] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.591 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=31] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.591 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=31 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=56] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=56 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=56] WebLoaderStrategy::scheduleLoad: URL will be loaded as data
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=0, frameID=0, resourceID=0] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[35149]: [webPageID=2652] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=1, new=0, old=1)
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [pageID=2652, frameID=4294967302, isMainFrame=1] LocalFrameView::fireLayoutRelatedMilestonesIfNeeded: Firing first visually non-empty layout milestone on the main frame
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstVisuallyNonEmptyLayout)
+2026-12-25 05:43:48.605 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstVisuallyNonEmptyLayoutForFrame
+2026-12-25 05:43:48.606 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebLocalFrameLoaderClient::completePageTransitionIfNeeded: dispatching didCompletePageTransition
+2026-12-25 05:43:48.608 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didFinishDocumentLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 05:43:48.609 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=30] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.609 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=30] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.609 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=30 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.636 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstLayoutForFrame
+2026-12-25 05:43:48.637 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstLayout)
+2026-12-25 05:43:48.652 Df Folio[29330:1727c] [com.apple.WebKit:Layout] WebContent[35149]: [webFrameID=4294967302, webPageID=2652] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstMeaningfulPaint)
+2026-12-25 05:43:48.665 Df Folio[29330:1727c] [com.apple.CoreAnalytics:client] WebContent[35149] No XPC connection in Simulator
+2026-12-25 05:43:48.674 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=56 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.675 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webFrameID=38654705665, webPageID=2652] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 05:43:48.675 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webFrameID=38654705666, webPageID=2652] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 05:43:48.708 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=51] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 05:43:48.709 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=52] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 05:43:48.710 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=51] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 05:43:48.710 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=51 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.713 Df Folio[29330:171ca] [com.apple.xpc:connection] [0x1312917c0] activating connection: mach=true listener=false peer=false name=com.apple.ScreenTimeAgent
+2026-12-25 05:43:48.735 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131025000 (pageProxyID=2651) -[WKWebView _didCommitLayerTree:] - received a commit (2) while deferring visible content rect updates (dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 2, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-25 05:43:48.737 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131025000 (pageProxyID=2651) -[WKWebView _updateVisibleContentRects:] - performing first visible content rect update after deferring updates
+2026-12-25 05:43:48.747 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=52] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 05:43:48.747 Df Folio[29330:171ca] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 05:43:48.747 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=52 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.758 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=87] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:48.758 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=87 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:48.758 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=87] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:48.758 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=87] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:48.758 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=87] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:48.783 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=87] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:48.783 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=87] WebResourceLoader::didReceiveResource
+2026-12-25 05:43:48.783 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=87 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:48.791 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-25 05:43:48.791 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]: Memory usage info dump at MainFrameLoadCompleted:
+2026-12-25 05:43:48.791 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   page_count: 1
+2026-12-25 05:43:48.791 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   backforward_cache_page_count: 0
+2026-12-25 05:43:48.792 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   document_count: 3
+2026-12-25 05:43:48.792 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   javascript_gc_heap_capacity_mb: 10
+2026-12-25 05:43:48.792 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   javascript_gc_heap_extra_memory_size_mb: 2
+2026-12-25 05:43:48.792 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   internal_mb: 39
+2026-12-25 05:43:48.792 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   compressed_mb: 0
+2026-12-25 05:43:48.793 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   phys_footprint_mb: 41
+2026-12-25 05:43:48.793 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   resident_size_mb: 175
+2026-12-25 05:43:48.793 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]:   virtual_size_mb: 418714
+2026-12-25 05:43:48.793 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::progressCompleted: frameID 4294967302, value 0.768958, tracked frames 1, originating frameID 4294967302, isMainLoad 1
+2026-12-25 05:43:48.793 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: ProgressTracker::finalProgressComplete: value 0.768958, tracked frames 0, originating frameID 4294967302, isMainLoad 1, isMainLoadProgressing 0
+2026-12-25 05:43:48.793 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652 frameID=4294967302 isMainFrame=1] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 05:43:48.799 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didFinishLoadForFrame: frameID=4294967302, isMainFrame=1
+2026-12-25 05:43:48.799 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e13c1c0 - NavigationState will release its process network assertion soon because the page load completed
+2026-12-25 05:43:48.803 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f40f0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.803 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4210 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.805 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4300 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.807 Df Folio[29330:181f5] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x1312dfb10>
+2026-12-25 05:43:48.810 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.810 Df Folio[29330:181f5] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 05:43:48.811 Df Folio[29330:181f5] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 05:43:48.811 Df Folio[29330:181f5] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x131296670>
+2026-12-25 05:43:48.812 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.813 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f40f0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.814 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.816 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.818 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.819 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4210 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.822 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.822 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4300 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.826 Df Folio[29330:181f5] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x131296670>
+2026-12-25 05:43:48.829 Df Folio[29330:181f5] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x1312effc0>: taskID = 7, taskName = com.google.backgroundPing, creationTime = 1401 (elapsed = 0).
+2026-12-25 05:43:48.849 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 05:43:48.859 Df Folio[29330:1a74d] [com.apple.network:connection] [C2] event: client:connection_reused @165.492s
+2026-12-25 05:43:48.861 Df Folio[29330:1a74d] [com.apple.network:connection] nw_protocol_socket_notify [C2.1.2.1:3] nw_protocol_notification_type_connection_idle is false
+2026-12-25 05:43:48.863 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> now using Connection 2
+2026-12-25 05:43:48.868 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x10331c800 - WKApplicationStateTrackingView: View with page [0x103383818, pageProxyID=2174] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 05:43:48.873 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131026000 (pageProxyID=2174) -[WKWebView _endLiveResize]
+2026-12-25 05:43:48.873 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> sent request, body N 0
+2026-12-25 05:43:48.878 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x137043c00 - WKApplicationStateTrackingView: View with page [0x103381c18, pageProxyID=2651] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 05:43:48.878 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131025000 (pageProxyID=2651) -[WKWebView _endLiveResize]
+2026-12-25 05:43:48.892 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x10e0d0220 - ApplicationStateTracker: add observers for scene
+2026-12-25 05:43:48.892 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x137043c00 - WKApplicationStateTrackingView: View with page [0x103381c18, pageProxyID=2651] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 05:43:48.894 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131025000 (pageProxyID=2651) -[WKWebView _endLiveResize]
+2026-12-25 05:43:48.899 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x1323e3510>
+2026-12-25 05:43:48.899 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x131296670>
+2026-12-25 05:43:48.899 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x131296670>
+2026-12-25 05:43:48.899 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x1312f7b40>: taskID = 8, taskName = com.google.backgroundPing, creationTime = 1401 (elapsed = 0).
+2026-12-25 05:43:48.900 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 05:43:48.901 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4480 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.901 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f44e0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.906 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.911 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.911 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 05:43:48.912 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.922 Df Folio[29330:1a5ab] [com.apple.network:path] nw_path_libinfo_path_check [7A9CB232-0672-4744-97E1-652019050878 Hostname#1e267363:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 05:43:48.927 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Connection 4: enabling TLS
+2026-12-25 05:43:48.927 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Connection 4: starting, TC(0x0)
+2026-12-25 05:43:48.927 Df Folio[29330:1a74d] [com.apple.network:connection] [C4 642853E1-D5F6-446F-8CF5-FF7F684A05A6 Hostname#2a35f3ee:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{1444EAAA-97C2-4DF2-913E-876AEA518D26}{(null)}{Y}{2}{0x0} (private), proc: EF0C83C0-85E1-3543-94F7-D9C34903A6B2, delegated upid: 0] start
+2026-12-25 05:43:48.954 Df Folio[29330:1a74d] [com.apple.network:connection] [C4 Hostname#2a35f3ee:443 initial parent-flow ((null))] event: path:start @0.026s
+2026-12-25 05:43:48.954 Df Folio[29330:1a74d] [com.apple.network:connection] [C4 Hostname#2a35f3ee:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.026s, uuid: C32918EE-688D-4B15-AA30-F26CBE63B814
+2026-12-25 05:43:48.954 Df Folio[29330:1a74d] [com.apple.network:connection] [C4 Hostname#2a35f3ee:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.026s
+2026-12-25 05:43:48.954 Df Folio[29330:1a74d] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C4] reporting state preparing
+2026-12-25 05:43:48.959 Df Folio[29330:1a74d] [com.apple.network:connection] [C4 Hostname#2a35f3ee:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.032s
+2026-12-25 05:43:48.960 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1 Hostname#2a35f3ee:443 initial path ((null))] event: path:start @0.032s
+2026-12-25 05:43:48.960 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1 Hostname#2a35f3ee:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.032s, uuid: C32918EE-688D-4B15-AA30-F26CBE63B814
+2026-12-25 05:43:48.960 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1 Hostname#2a35f3ee:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.032s
+2026-12-25 05:43:48.961 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1 Hostname#2a35f3ee:443 initial path ((null))] event: path:start @0.034s
+2026-12-25 05:43:48.963 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1 Hostname#2a35f3ee:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.035s, uuid: 7E3FB5A3-C7E9-4A9A-B492-E27C35853E5F
+2026-12-25 05:43:48.968 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.974 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f44e0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.977 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4540 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.981 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f45a0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.984 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4600 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.985 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4660 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.985 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 05:43:48.985 Df Folio[29330:171ca] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 05:43:48.985 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x103383818 - [pageProxyID=2174, webPageID=2175, PID=31164] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 05:43:48.985 Df Folio[29330:171ca] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 05:43:48.986 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4480 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.986 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f46c0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.986 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f40f0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.986 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103381c18 - [pageProxyID=2651, webPageID=2652, PID=35149] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.416 firstMeaningfulPaint=0.533 domContentLoaded=0.419 loadEvent=0.602 subresourcesFinished=0.602
+2026-12-25 05:43:48.986 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.987 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.987 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.987 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.987 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.990 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.990 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.990 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.990 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.991 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.991 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:48.994 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:48.997 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4210 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.998 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4300 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.999 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1 Hostname#2a35f3ee:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.071s
+2026-12-25 05:43:48.999 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4540 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:48.999 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f45a0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.002 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4600 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.002 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4660 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.008 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f46c0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.008 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f40f0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.008 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:49.013 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:49.024 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:49.025 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4300 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.026 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> setting up Connection 4
+2026-12-25 05:43:49.041 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:49.078 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4210 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.094 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> received response, status 200 content K
+2026-12-25 05:43:49.095 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> done using Connection 2
+2026-12-25 05:43:49.095 Df Folio[29330:1a74d] [com.apple.network:connection] [C2] event: client:connection_idle @165.728s
+2026-12-25 05:43:49.095 Df Folio[29330:1a74d] [com.apple.network:connection] nw_protocol_socket_notify [C2.1.2.1:3] nw_protocol_notification_type_connection_idle is true
+2026-12-25 05:43:49.103 Df Folio[29330:1a74d] [com.apple.network:connection] nw_endpoint_resolver_update [C4.1.1 Hostname#2a35f3ee:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#4301038b:443
+2026-12-25 05:43:49.113 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1 Hostname#2a35f3ee:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.186s
+2026-12-25 05:43:49.156 Df Folio[29330:1a74d] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> response ended
+2026-12-25 05:43:49.173 Df Folio[29330:181f5] [com.apple.CFNetwork:Summary] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> summary for task success {transaction_duration_ms=319, response_status=200, connection=2, reused=1, reused_after_ms=91292, request_start_ms=9, request_duration_ms=9, response_start_ms=240, response_duration_ms=62, request_bytes=1328, request_throughput_kbps=1146, response_bytes=108, response_throughput_kbps=13, cache_hit=false}
+2026-12-25 05:43:49.174 Df Folio[29330:181f5] [com.apple.CFNetwork:Default] Task <5E877FCD-E2AA-4AA9-A828-AFF5672E319C>.<5> finished successfully
+2026-12-25 05:43:49.177 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 7
+2026-12-25 05:43:49.177 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Ending task with identifier 7 and description: <_UIBackgroundTaskInfo: 0x1312effc0>: taskID = 7, taskName = com.google.backgroundPing, creationTime = 1401 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x1312de280>
+2026-12-25 05:43:49.177 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x131296670> (used by background task with identifier 7: <_UIBackgroundTaskInfo: 0x1312effc0>: taskID = 7, taskName = com.google.backgroundPing, creationTime = 1401 (elapsed = 0))
+2026-12-25 05:43:49.190 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1.1 IPv4#4301038b:443 initial path ((null))] event: path:start @0.262s
+2026-12-25 05:43:49.194 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1.1 IPv4#4301038b:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.266s, uuid: CF2B51A1-E032-4DE7-9FCE-89E30FD15D2C
+2026-12-25 05:43:49.194 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4420 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.194 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4510 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.195 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:49.195 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:49.195 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:49.196 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4420 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.198 Df Folio[29330:1a74d] [com.apple.network:connection] [C4.1.1.1 IPv4#4301038b:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.270s
+2026-12-25 05:43:49.202 Df Folio[29330:1a5ab] [com.apple.network:connection] nw_socket_handle_socket_event [C4.1.1.1:3] Socket received CONNECTED event
+2026-12-25 05:43:49.202 Df Folio[29330:1a5ab] [com.apple.network:connection] nw_flow_connected [C4.1.1.1 IPv4#4301038b:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (socket)
+2026-12-25 05:43:49.202 Df Folio[29330:1a5ab] [com.apple.network:connection] [C4.1.1.1 IPv4#4301038b:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.274s
+2026-12-25 05:43:49.206 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C4.1.1.1:2][0x1313951e0] TLS configured [server(0) min_version(0x0303) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 05:43:49.206 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C4.1.1.1:2][0x1313951e0] Client handshake started
+2026-12-25 05:43:49.207 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[35149] 0x104674008 - [webPageID=2652] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:49.207 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS client enter_early_data
+2026-12-25 05:43:49.207 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4510 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.207 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS client read_server_hello
+2026-12-25 05:43:49.227 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4720 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.227 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 05:43:49.240 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [pageID=2175, frameID=4294967301, resourceID=93] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:49.240 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[31164]: [pageID=2175, frameID=4294967301, resourceID=93 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:49.240 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [webPageID=2175, frameID=4294967301, resourceID=93] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:49.240 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [webPageID=2175, frameID=4294967301, resourceID=93] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:49.240 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [webPageID=2175, frameID=4294967301, resourceID=93] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:49.241 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 05:43:49.241 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 05:43:49.244 Df Folio[29330:1727c] [com.apple.WebKit:Process] WebContent[31164] 0x106a74008 - [webPageID=2175] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 05:43:49.244 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f4720 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 05:43:49.251 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 05:43:49.257 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 05:43:49.258 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 05:43:49.258 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 05:43:49.258 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C4.1.1.1:2][0x1313951e0] Performing external trust evaluation
+2026-12-25 05:43:49.278 A  Folio[29330:181f5] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.283 A  Folio[29330:181f5] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:49.283 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [webPageID=2175, frameID=4294967301, resourceID=93] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:49.284 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [webPageID=2175, frameID=4294967301, resourceID=93] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 05:43:49.284 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[31164]: [webPageID=2175, frameID=4294967301, resourceID=93] WebResourceLoader::didFinishResourceLoad: (length=42)
+2026-12-25 05:43:49.284 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[31164]: [pageID=2175, frameID=4294967301, resourceID=93 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:49.285 A  Folio[29330:181f5] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.285 Df Folio[29330:181f5] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C4.1.1.1:2][0x1313951e0] Asyncing for external verify block
+2026-12-25 05:43:49.287 Df Folio[29330:181f5] [com.apple.CFNetwork:Default] Connection 4: asked to evaluate TLS Trust
+2026-12-25 05:43:49.294 Df Folio[29330:181f5] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> auth completion disp=1 cred=0x0
+2026-12-25 05:43:49.294 Df Folio[29330:181f5] [com.apple.securityd:trust] (Trust 0x13123f480) No pending evals, starting
+2026-12-25 05:43:49.296 A  Folio[29330:181f5] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 05:43:49.300 Df Folio[29330:181f5] [com.apple.xpc:connection] [0x137019180] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:49.304 Df Folio[29330:181f5] [com.apple.securityd:trust] (Trust 0x13123f480) Completed async eval kickoff
+2026-12-25 05:43:49.326 Df Folio[29330:181f5] [com.apple.securityd:trust] (Trust 0x13123f480) trustd returned 4
+2026-12-25 05:43:49.326 Df Folio[29330:181f5] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 05:43:49.326 Df Folio[29330:181f5] [com.apple.securityd:trust] (Trust 0x13123f300) No pending evals, starting
+2026-12-25 05:43:49.326 A  Folio[29330:181f5] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 05:43:49.327 Df Folio[29330:181f5] [com.apple.xpc:connection] [0x137019e00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:49.327 Df Folio[29330:181f5] [com.apple.securityd:trust] (Trust 0x13123f300) Completed async eval kickoff
+2026-12-25 05:43:49.327 Df Folio[29330:181f5] [com.apple.xpc:connection] [0x137019180] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:49.330 Df Folio[29330:1a5ab] [com.apple.securityd:trust] (Trust 0x13123f300) trustd returned 4
+2026-12-25 05:43:49.330 Df Folio[29330:1a5ab] [com.apple.CFNetwork:Default] Connection 4: TLS Trust result 0
+2026-12-25 05:43:49.330 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C4.1.1.1:2][0x1313951e0] Returning from external verify block with result: true
+2026-12-25 05:43:49.330 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C4.1.1.1:2][0x1313951e0] Certificate verification result: OK
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS 1.3 client done
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS client finish_client_handshake
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C4.1.1.1:2][0x1313951e0] Client handshake state: TLS client done
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C4.1.1.1:2][0x1313951e0] Client handshake done
+2026-12-25 05:43:49.331 A  Folio[29330:1a5ab] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.331 A  Folio[29330:1a5ab] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:49.331 A  Folio[29330:1a5ab] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.331 Df Folio[29330:1a5ab] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C4.1.1.1:2][0x1313951e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h2) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(125ms) flight_time(50ms) rtt(34ms) write_stalls(0) read_stalls(2) pake(0x0000)]
+2026-12-25 05:43:49.332 Df Folio[29330:1a5ab] [com.apple.network:connection] nw_flow_connected [C4.1.1.1 IPv4#4301038b:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-3464322749)
+2026-12-25 05:43:49.333 Df Folio[29330:1a5ab] [com.apple.network:connection] [C4.1.1.1 IPv4#4301038b:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.405s
+2026-12-25 05:43:49.333 Df Folio[29330:1a5ab] [com.apple.network:connection] [C4.1.1 Hostname#2a35f3ee:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.405s
+2026-12-25 05:43:49.333 Df Folio[29330:1a5ab] [com.apple.network:connection] [C4.1 Hostname#2a35f3ee:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.405s
+2026-12-25 05:43:49.333 Df Folio[29330:1a5ab] [com.apple.network:connection] nw_flow_connected [C4 IPv4#4301038b:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 05:43:49.333 Df Folio[29330:1a5ab] [com.apple.network:connection] [C4 IPv4#4301038b:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.406s
+2026-12-25 05:43:49.334 Df Folio[29330:1a5ab] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C4] reporting state ready
+2026-12-25 05:43:49.336 A  Folio[29330:1a5ab] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.336 A  Folio[29330:1a5ab] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:49.336 A  Folio[29330:1a5ab] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.336 A  Folio[29330:1a5ab] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.336 A  Folio[29330:1a5ab] (Security) SecKeyCopyAttributes
+2026-12-25 05:43:49.336 A  Folio[29330:1a5ab] (Security) SecKeyCopyPublicBytes
+2026-12-25 05:43:49.336 Df Folio[29330:1a5ab] [com.apple.xpc:connection] [0x137019e00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:49.336 Df Folio[29330:1a5ab] [com.apple.CFNetwork:Default] Connection 4: connected successfully
+2026-12-25 05:43:49.336 Df Folio[29330:1a5ab] [com.apple.CFNetwork:Default] Connection 4: TLS handshake complete
+2026-12-25 05:43:49.336 Df Folio[29330:1a5ab] [com.apple.CFNetwork:Default] Connection 4: ready C(N) E(N)
+2026-12-25 05:43:49.337 Df Folio[29330:1a5ab] [com.apple.network:connection] [C4] event: client:connection_reused @0.409s
+2026-12-25 05:43:49.337 Df Folio[29330:1a5ab] [com.apple.network:connection] nw_protocol_socket_notify [C4.1.1.1:3] nw_protocol_notification_type_connection_idle is false
+2026-12-25 05:43:49.337 Df Folio[29330:1a5ab] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> now using Connection 4
+2026-12-25 05:43:49.338 Df Folio[29330:1a5ab] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> sent request, body N 0
+2026-12-25 05:43:49.374 Df Folio[29330:1b25f] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> received response, status 200 content K
+2026-12-25 05:43:49.378 Df Folio[29330:1b25f] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> done using Connection 4
+2026-12-25 05:43:49.378 Df Folio[29330:1b25f] [com.apple.network:connection] [C4] event: client:connection_idle @0.450s
+2026-12-25 05:43:49.378 Df Folio[29330:1b25f] [com.apple.network:connection] nw_protocol_socket_notify [C4.1.1.1:3] nw_protocol_notification_type_connection_idle is true
+2026-12-25 05:43:49.378 A  Folio[29330:1b25f] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 05:43:49.381 Df Folio[29330:1b25f] [com.apple.xpc:connection] [0x137019e00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 05:43:49.558 Df Folio[29330:1b25f] [com.apple.xpc:connection] [0x137019e00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:49.558 Df Folio[29330:1b25f] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> response ended
+2026-12-25 05:43:49.558 Df Folio[29330:1b25f] [com.apple.CFNetwork:Summary] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> summary for task success {transaction_duration_ms=657, response_status=200, connection=4, protocol="h2", domain_lookup_duration_ms=115, connect_duration_ms=136, secure_connection_duration_ms=125, private_relay=false, request_start_ms=436, request_duration_ms=0, response_start_ms=473, response_duration_ms=183, request_bytes=1423, request_throughput_kbps=45911, response_bytes=428, response_throughput_kbps=18, cache_hit=false}
+2026-12-25 05:43:49.558 Df Folio[29330:1b25f] [com.apple.CFNetwork:Default] Task <F7750D2F-B916-40FC-85F7-6A78C55879E6>.<6> finished successfully
+2026-12-25 05:43:49.559 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 8
+2026-12-25 05:43:49.559 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Ending task with identifier 8 and description: <_UIBackgroundTaskInfo: 0x1312f7b40>: taskID = 8, taskName = com.google.backgroundPing, creationTime = 1401 (elapsed = 1), _expireHandler: <__NSMallocBlock__: 0x1323e0a80>
+2026-12-25 05:43:49.559 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x131296670> (used by background task with identifier 8: <_UIBackgroundTaskInfo: 0x1312f7b40>: taskID = 8, taskName = com.google.backgroundPing, creationTime = 1401 (elapsed = 1))
+2026-12-25 05:43:49.559 Df Folio[29330:171ca] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x131296670> for task identifier: 8
+2026-12-25 05:43:50.016 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=114] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:50.016 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=114 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:50.016 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=114] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 05:43:50.016 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=114] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 05:43:50.016 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=114] WebResourceLoader::WebResourceLoader
+2026-12-25 05:43:50.060 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=114] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 05:43:50.061 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=114] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 05:43:50.061 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[35149]: [webPageID=2652, frameID=4294967302, resourceID=114] WebResourceLoader::didFinishResourceLoad: (length=42)
+2026-12-25 05:43:50.061 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[35149]: [pageID=2652, frameID=4294967302, resourceID=114 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:50.273 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x10331c800 - WKApplicationStateTrackingView: View with page [0x103383818, pageProxyID=2174] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 05:43:50.274 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x131026000 (pageProxyID=2174) -[WKWebView _endLiveResize]
+2026-12-25 05:43:50.275 Df Folio[29330:171ca] [com.apple.xpc:connection] [0x137019f40] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:50.275 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103383818 - [pageProxyID=2174, webPageID=2175, PID=31164] WebPageProxy::close:
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::invalidate(469419765)
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::invalidate(469419765)
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::~VideoPresentationManagerProxy(469419765)
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::invalidate(469419765)
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::~PlaybackSessionManagerProxy(469419765)
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:ProcessCapabilities] 0x103383818 - [pageProxyID=2174, webPageID=2175, PID=31164] WebPageProxy::setMediaCapability: clearing media capability
+2026-12-25 05:43:50.276 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::removeWebPage: webPage=0x103383818, pageProxyID=2174, webPageID=2175
+2026-12-25 05:43:50.277 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-25 05:43:50.277 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f42a0 - [PID=31164, throttler=0x10e0d9850] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'View is visible'
+2026-12-25 05:43:50.278 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(3, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+2026-12-25 05:43:50.278 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d97c0 - [PID=31164] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+2026-12-25 05:43:50.278 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 05:43:50.278 Df Folio[29330:171ca] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 05:43:50.278 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d97c0 - [PID=31164] WebProcessProxy::didChangeThrottleState: type=1
+2026-12-25 05:43:50.278 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d97c0 - [PID=31164] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+2026-12-25 05:43:50.278 Df Folio[29330:1b2fe] [com.apple.WebKit:ProcessSuspension] 0x10e164540 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=31164
+2026-12-25 05:43:50.280 Df Folio[29330:171ca] [com.apple.WebKit:Loading] 0x103383818 - [pageProxyID=2174, webPageID=2175, PID=31164] WebPageProxy::destructor:
+2026-12-25 05:43:50.280 Df Folio[29330:1b2fe] [com.apple.WebKit:ProcessSuspension] 0x10e164540 - ProcessAssertion() Successfully granted capability
+2026-12-25 05:43:50.281 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x10e0d0340 - ~ApplicationStateTracker
+2026-12-25 05:43:50.281 Df Folio[29330:171ca] [com.apple.WebKit:ViewState] 0x10e0d0340 - ApplicationStateTracker::setIsInBackground: 1
+2026-12-25 05:43:50.282 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[31164]: [sessionID=1] WebProcess::prepareToSuspend: isSuspensionImminent=0, remainingRunTime=0.003638s
+2026-12-25 05:43:50.282 Df Folio[29330:1727c] [com.apple.WebKit:ProcessSuspension] WebContent[31164] 0x10f060100 - [sessionID=1] WebProcess::releaseMemory: BEGIN
+2026-12-25 05:43:50.284 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-25 05:43:50.284 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-25 05:43:50.284 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSwapping] 0x10e0bc2a0 - [PID=31164] WebProcessCache::canCacheProcess: Not caching process because the cache has no capacity
+2026-12-25 05:43:50.284 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::shutDown:
+2026-12-25 05:43:50.284 Df Folio[29330:171ca] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 05:43:50.284 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::processWillShutDown:
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+2026-12-25 05:43:50.285 Df Folio[29330:1a5ab] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ProcessAssertion::acquireSync Trying to take RBS assertion 'XPCConnectionTerminationWatchdog' for process with PID=31164
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::clearAssertion:
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::clearAssertion: Releasing near-suspended assertion
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d97c0 - [PID=31164] WebProcessProxy::didChangeThrottleState: type=0
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d97c0 - [PID=31164] WebProcessProxy::didChangeThrottleState(Suspended) Release all assertions for network process
+2026-12-25 05:43:50.285 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::didDisconnectFromProcess:
+2026-12-25 05:43:50.286 Df Folio[29330:171ca] [com.apple.WebKit:Process] 0x10e0d97c0 - [PID=31164] WebProcessProxy::destructor:
+2026-12-25 05:43:50.286 Df Folio[29330:171ca] [com.apple.WebKit:BackForwardCache] WebBackForwardCache::clear
+2026-12-25 05:43:50.286 Df Folio[29330:1a5ab] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ProcessAssertion() Successfully granted capability
+2026-12-25 05:43:50.286 Df Folio[29330:1a5ab] [com.apple.WebKit:ProcessSuspension] 0x10e1646c0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=31164
+2026-12-25 05:43:50.287 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=31164] ProcessThrottler::didDisconnectFromProcess:
+2026-12-25 05:43:50.287 Df Folio[29330:171ca] [com.apple.extensionkit:launch] Assertion for extension process 'ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 3F8836DC-346F-42AE-8547-549EAF5A4EBF]) pid: 31164' invalidated
+2026-12-25 05:43:50.288 E  Folio[29330:1a5ab] [com.apple.runningboard:assertion] Error acquiring assertion: <Error Domain=RBSAssertionErrorDomain Code=2 "Specified target process 31164 does not exist" UserInfo={NSLocalizedFailureReason=Specified target process 31164 does not exist}>
+2026-12-25 05:43:50.288 Df Folio[29330:1a5ab] [com.apple.WebKit:ProcessSuspension] 0x10e1646c0 - ProcessAssertion() Failed to grant capability Suspended
+2026-12-25 05:43:50.289 E  Folio[29330:1a5ab] [com.apple.WebKit:ProcessSuspension] 0x10e1646c0 - ProcessAssertion::acquireSync Failed to acquire RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=31164, error: (null)
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=0] ProcessThrottler::invalidateAllActivities: BEGIN (foregroundActivityCount: 0, backgroundActivityCount: 0)
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0d9850 - [PID=0] ProcessThrottler::invalidateAllActivities: END
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e164480 - ~ProcessAssertion: Releasing process assertion 'WebProcess Foreground Assertion' for process with PID=31164
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.xpc:connection] [0x137019040] invalidated after the last release of the connection object
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e1646c0 - ProcessAssertion::processAssertionWasInvalidated() PID=31164
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e164540 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=31164
+2026-12-25 05:43:50.289 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e1646c0 - ~ProcessAssertion: Releasing process assertion 'WebProcess NearSuspended Assertion' for process with PID=31164
+2026-12-25 05:43:50.290 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Foreground assertion for process with PID=0 was invalidated
+2026-12-25 05:43:50.290 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+2026-12-25 05:43:50.331 A  Folio[29330:1b2fe] (RunningBoardServices) assertionsDidInvalidate
+2026-12-25 05:43:50.333 A  Folio[29330:1b2fe] (RunningBoardServices) processDidExit
+2026-12-25 05:43:50.333 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ProcessAssertion: RBS Background assertion for process with PID=31164 was invalidated
+2026-12-25 05:43:50.333 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ProcessAssertion::processAssertionWasInvalidated() PID=31164
+2026-12-25 05:43:50.333 Df Folio[29330:1b2fe] [com.apple.runningboard:process] Firing exit handlers for 31164 with context <RBSProcessExitContext| voluntary>
+2026-12-25 05:43:50.333 Df Folio[29330:1b2fe] [com.apple.runningboard:process] Calling process death completion block for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.folio((null))>:29330])>{vt hash: 71395982}[uuid:3F8836DC-346F-42AE-8547-549EAF5A4EBF]{definition:com.apple.WebKit.WebContent[extension][client]}:31164]
+2026-12-25 05:43:51.313 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29341] [0x108ac8780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:51.313 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29341] [0x108ac8780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:51.313 Df Folio[29330:1b2fe] [com.apple.xpc:connection] [0x131291400] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:51.313 Df Folio[29330:1b2fe] [com.apple.xpc:connection] [0x131291400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:51.315 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29522] [0x106a84140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:43:51.315 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29522] [0x106a84140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:43:51.800 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e13c1c0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 05:43:51.800 Df Folio[29330:171ca] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 35149
+2026-12-25 05:43:51.800 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e0f43f0 - [PID=35149, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 05:43:57.218 Df Folio[29330:1a5ab] [com.apple.xpc:connection] [0x137019040] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:57.221 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29341] [0x108ac8780] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:57.222 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[35149] [0x1046d0780] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:57.222 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29522] [0x106a84140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 05:43:57.672 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[29341]: [pageID=9, frameID=4294967297, resourceID=109] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 05:43:57.672 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[29341]: [pageID=9, frameID=4294967297, resourceID=109 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 05:43:57.672 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[29341] 0x1110680e0 - [resourceLoader=0x112011000, frameLoader=0x1111b4100, frame=0x111057400, webPageID=9, frameID=4294967297, resourceID=109] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 05:43:57.672 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[29341] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=109] WebURLSchemeTaskProxy::startLoading
+2026-12-25 05:43:57.714 Df Folio[29330:1727c] [com.apple.WebKit:Network] WebContent[29341] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=109] WebURLSchemeTaskProxy::didComplete
+2026-12-25 05:43:57.714 Df Folio[29330:1727c] [com.apple.WebKit:ResourceLoading] WebContent[29341]: [pageID=9, frameID=4294967297, resourceID=109 SubResourceLoader::didFinishLoading
+2026-12-25 05:43:58.793 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 39606784 bytes of memory after the page load.
+2026-12-25 05:44:03.794 Df Folio[29330:1727c] [com.apple.WebKit:PerformanceLogging] WebContent[35149]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.1% CPU after the page load.
+2026-12-25 05:44:20.291 E  Folio[29330:171ca] [com.apple.browserEngineKit:general] Failed to terminate process: Error Domain=com.apple.extensionKit.errorDomain Code=18 "(null)" UserInfo={NSUnderlyingError=0x137065f80 {Error Domain=RBSRequestErrorDomain Code=3 "No such process found" UserInfo={NSLocalizedFailureReason=No such process found}}}
+2026-12-25 05:44:20.292 Df Folio[29330:171ca] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ~ProcessAssertion: Releasing process assertion 'XPCConnectionTerminationWatchdog' for process with PID=31164
+2026-12-25 05:44:22.806 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29341] [0x108ac8780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:44:22.807 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29341] [0x108ac8780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:44:22.816 Df Folio[29330:1a5ab] [com.apple.xpc:connection] [0x137019040] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:44:22.816 Df Folio[29330:1a5ab] [com.apple.xpc:connection] [0x137019040] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:44:22.821 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[35149] [0x1046d0780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:44:22.821 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[35149] [0x1046d0780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 05:44:22.823 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29522] [0x106a84140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 05:44:22.823 Df Folio[29330:1727c] [com.apple.xpc:connection] WebContent[29522] [0x106a84140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
